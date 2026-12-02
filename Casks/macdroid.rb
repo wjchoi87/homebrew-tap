@@ -1,6 +1,6 @@
 cask "macdroid" do
-  version "1.0.0"
-  sha256 "d8e382a903dc1483ea5491cdf5604c42d96e6ff8b64526471f467123ad5335cf"
+  version "1.1.0"
+  sha256 "383716950cb986a091b0359ade919b63975011e97e6ae1530c64199f55e2a9cd"
 
   url "https://github.com/wjchoi87/MacDroid/releases/download/v#{version}/MacDroid-#{version}-macos-arm64.zip"
   name "MacDroid"
