@@ -1,6 +1,6 @@
 cask "pawmit" do
-  version "0.2.7"
-  sha256 "2be0e63a4d6c86a2a95f0c4b961f1cc1dc711c947ca4e5dd644189b10eb6bd87"
+  version "0.2.8"
+  sha256 "7d49c0936e0892d29b9795c96dd7431478b535380f6c87be50aca3aeda238423"
 
   url "https://github.com/wjchoi87/Pawmit/releases/download/v#{version}/Pawmit-#{version}.zip"
   name "Pawmit"
