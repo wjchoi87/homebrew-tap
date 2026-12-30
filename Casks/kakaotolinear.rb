@@ -1,6 +1,6 @@
 cask "kakaotolinear" do
-  version "0.5.6"
-  sha256 "78584beff9a7ad3292de53339a5960693ed95b8022f5f35588d34019bcc9ac66"
+  version "0.5.7"
+  sha256 "6e9930bcdc134b9f2fe2078cbe21bd0bf7223c1000205b174998488ac11de582"
 
   url "https://github.com/wjchoi87/KakaoToLinear/releases/download/v#{version}/KakaoToLinear-#{version}.zip"
   name "KakaoToLinear"
